@@ -1,7 +1,7 @@
 # Hospital Capacity Digital Twin
 ### A Validated and Stress-Tested Hospital Decision-Support Platform
 
-**Healthcare Analytics Capstone | November 2026**
+**Healthcare Analytics Capstone 
 
 An integrated hospital decision-support prototype combining readmission risk prediction, digital-twin hospital bed-capacity simulation, and a locally hosted LLM-powered Text-to-SQL assistant.
 
